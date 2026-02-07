@@ -1,0 +1,48 @@
+{
+  "name": "@misu/dconnect",
+  "version": "1.6.2",
+  "description": "Connect to Discord voice channel",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "status",
+    "user",
+    "presence",
+    "spotify",
+    "lanyard"
+  ],
+  "author": "misu",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.10.0",
+    "boxen": "^8.0.1",
+    "chalk": "^5.4.1",
+    "cli-highlight": "^2.1.11",
+    "clipboardy": "^4.0.0",
+    "commander": "^12.1.0",
+    "consola": "^3.4.2",
+    "events": "^3.3.0",
+    "inquirer": "^13.1.0",
+    "open": "^10.1.2",
+    "ora": "^8.2.0",
+    "ws": "^8.18.3"
+  },
+  "bin": {
+    "dconnect": "src/index.mjs"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/mishuw"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mishuw/dconnect.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mishuw/dconnect/issues"
+  },
+  "type": "module"
+}
