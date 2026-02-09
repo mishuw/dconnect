@@ -1,6 +1,6 @@
 {
-  "name": "@misu/dconnect",
-  "version": "1.6.2",
+  "name": "@misudev/dconnect",
+  "version": "1.6.3",
   "description": "Connect to Discord voice channel",
   "main": "index.mjs",
   "scripts": {

@@ -125,7 +125,12 @@ class VoiceConnection extends EventEmitter {
         break;
 
       case VOICE_OP_CODES.HELLO:
-        this.setupHeartbeat();
+        if (this.heartbeatInterval) clearInterval(this.heartbeatInterval);
+        this.heartbeatInterval = setInterval(() => {
+          this.ws.send(
+            JSON.stringify({ op: VOICE_OP_CODES.HEARTBEAT, d: Date.now() }),
+          );
+        }, d.heartbeat_interval);
         break;
     }
   }
